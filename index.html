@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Finance Dashboard</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+<header>
+    <h1>SRI VENKATESHWARA AUTO FINANCE</h1>
+    <p>Loan & EMI Performance Monitoring Dashboard for Financial Decision Support | May 2026</p>
+    <p><strong>Purpose:</strong> Monitor loan performance, track EMI collections, identify pending payments, and support financial decision-making.</p>
+</header>
+<div class="container">
+    <div class="section filters">
+        <h2>Filters</h2>
+        <label>Date:</label>
+        <input type="date"> to <input type="date">
+        <label>Customer:</label>
+        <input type="text" placeholder="Search customer">
+        <label>Status:</label>
+        <select>
+            <option>All</option>
+            <option>Paid</option>
+            <option>Pending</option>
+        </select>
+    </div>
+    <div class="section">
+        <h2>Key Performance Indicators</h2>
+        <div class="kpi-container">
+            <div class="kpi kpi-blue">
+                <h2>₹5,00,000</h2>
+                <p>Total Loan Disbursed</p>
+                <small>This Month</small>
+            </div>
+            <div class="kpi kpi-green">
+                <h2>₹48,000</h2>
+                <p>Total EMI Collected</p>
+                <small>This Month</small>
+            </div>
+            <div class="kpi kpi-red">
+                <h2>₹6,500</h2>
+                <p>Outstanding Amount</p>
+                <small>Needs Immediate Attention</small>
+            </div>
+            <div class="kpi kpi-purple">
+                <h2>₹8,500</h2>
+                <p>Net Profit</p>
+                <small>This Month</small>
+            </div>
+        </div>
+    </div>
+    <div class="section">
+        <h2>Charts & Analysis</h2>
+        <h4>Monthly EMI Collection Trend</h4>
+        <div class="chart">
+            <p>Jan - ₹30,000</p>
+            <div style="height:8px;background:#3498db;width:40%;margin-bottom:8px;"></div>
+            <p>Feb - ₹45,000</p>
+            <div style="height:8px;background:#3498db;width:60%;margin-bottom:8px;"></div>
+            <p>Mar - ₹50,000</p>
+            <div style="height:8px;background:#3498db;width:70%;margin-bottom:8px;"></div>
+            <p>Apr - ₹40,000</p>
+            <div style="height:8px;background:#3498db;width:55%;margin-bottom:8px;"></div>
+            <p>May - ₹50,000</p>
+            <div style="height:8px;background:#3498db;width:70%;"></div>
+        </div>
+        <p><em>Insight: EMI collections show steady growth with slight fluctuation in April.</em></p>
+        <h4>Loan Distribution</h4>
+        <div class="chart">
+            <p>Personal Loan - 40%</p>
+            <p>Business Loan - 35%</p>
+            <p>Gold Loan - 25%</p>
+        </div>
+    </div>
+    <div class="section">
+        <h2>Customer Loan Details</h2>
+        <table>
+            <tr>
+                <th>Customer</th>
+                <th>Loan Type</th>
+                <th>Loan Amount</th>
+                <th>EMI Paid</th>
+                <th>Pending</th>
+                <th>Due Date</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>Ravi</td>
+                <td>Personal</td>
+                <td>₹10,000</td>
+                <td>₹5,000</td>
+                <td>₹5,000</td>
+                <td>10-May-2026</td>
+                <td class="status-pending">Pending</td>
+            </tr>
+            <tr>
+                <td>Arun</td>
+                <td>Business</td>
+                <td>₹15,000</td>
+                <td>₹15,000</td>
+                <td>₹0</td>
+                <td>05-May-2026</td>
+                <td class="status-paid">Paid</td>
+            </tr>
+            <tr>
+                <td>Kumar</td>
+                <td>Gold</td>
+                <td>₹20,000</td>
+                <td>₹10,000</td>
+                <td>₹10,000</td>
+                <td>12-May-2026</td>
+                <td class="status-pending">Pending</td>
+            </tr>
+        </table>
+        <p><small>Green = Paid | Red = Pending</small></p>
+    </div>
+    <div class="section">
+        <h2>Top Defaulters</h2>
+        <ul>
+            <li>Kumar — ₹10,000 pending</li>
+            <li>Ravi — ₹5,000 pending</li>
+        </ul>
+    </div>
+    <div class="section">
+        <h2>Alerts & Exceptions</h2>
+        <div class="alert">
+            ⚠ High Priority: 3 customers have overdue EMI payments totaling ₹25,000. Immediate follow-up required to minimize financial risk.
+        </div>
+    </div>
+</div>
+<footer>
+    Last Updated: May 2026 | Data Source: Internal Finance Records | Version 1.0
+</footer>
+</body>
+</html>
